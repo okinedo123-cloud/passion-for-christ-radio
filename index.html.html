@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Listen to Passion for Christ Radio, a 24/7 Christian internet radio station from Huntsville, Alabama.">
+  <meta name="theme-color" content="#170d21">
+  <title>Passion for Christ Radio</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home">
+        <img src="station-logo.webp" width="44" height="44" alt="">
+        <span>Passion for Christ <strong>Radio</strong></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#platforms">Platforms</a>
+        <a href="#about">About</a>
+        <a class="nav-listen" href="#listen">Listen live</a>
+      </nav>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="station-name">
+      <div class="shell hero-inner">
+        <p class="location"><span aria-hidden="true"></span> Christian radio · Huntsville, Alabama</p>
+        <h1 id="station-name">Passion for<br>Christ <em>Radio</em></h1>
+        <p class="slogan">Sharing the Word of God around the clock.</p>
+        <div class="listen" id="listen">
+          <div class="player">
+            <button id="play" class="play" type="button" aria-label="Play live radio" aria-controls="stream">
+              <span class="play-symbol" aria-hidden="true"></span>
+            </button>
+            <div class="player-copy">
+              <strong>Listen live</strong>
+              <span id="player-status" role="status">Press play to tune in</span>
+            </div>
+            <div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <audio id="stream" preload="none" src="https://streaming.radio.co/s89acb830b/listen"></audio>
+          <noscript><audio controls preload="none" src="https://streaming.radio.co/s89acb830b/listen"></audio></noscript>
+          <a class="streema" href="https://streema.com/radios/Passion_For_Christ_Radio">
+            <strong>Listen on Streema</strong>
+            <span>Passion for Christ Radio</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="about shell" id="about" aria-labelledby="about-title">
+      <img class="station-art" src="station-logo.webp" width="192" height="192" alt="Passion for Christ Radio logo">
+      <div>
+        <h2 id="about-title">About the station</h2>
+        <p>Passion for Christ Radio is a 24/7 Christian internet radio station based in Huntsville, Alabama. Tune in for worship, Scripture readings, prayer, and Bible teaching from Passion for Christ TV.</p>
+        <a href="https://passionforchristtv.org">Visit Passion for Christ TV</a>
+      </div>
+    </section>
+    <section class="platforms shell" id="platforms" aria-labelledby="platforms-title">
+      <h2 id="platforms-title">Where to listen</h2>
+      <div class="platform-grid">
+        <a href="https://streaming.radio.co/s89acb830b/listen"><strong>Radio.co</strong><span>Direct audio stream</span></a>
+        <a href="https://streema.com/radios/Passion_For_Christ_Radio"><strong>Streema / Simple Radio</strong><span>Station listing</span></a>
+        <a href="https://tunein.com/radio/s366163"><strong>TuneIn</strong><span>Station listing</span></a>
+        <a href="https://www.internet-radio.com/station/passionforchristradio/"><strong>Internet-Radio.com</strong><span>Station listing</span></a>
+        <a href="https://www.radio-browser.info/history/12525caf-69ef-434d-bfc1-3253a8560da3"><strong>Radio Browser</strong><span>Station listing</span></a>
+      </div>
+      <details>
+        <summary>Other listening platforms</summary>
+        <ul>
+          <li><a href="https://www.sonos.com/web-app">Sonos</a> — playback test pending.</li>
+          <li><a href="https://mytuner-radio.com/">myTuner Radio</a>, <a href="https://onlineradiobox.com/">Online Radio Box</a>, and <a href="https://www.radio.net/">radio.net</a> — station listings pending.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <span>Passion for Christ Radio</span>
+      <nav aria-label="Connect with the ministry">
+        <a href="https://www.facebook.com/groups/passionforchristministries">Facebook</a>
+        <a href="https://www.instagram.com/passion4christ777/">Instagram</a>
+        <a href="https://x.com/P4ChristChurch">X</a>
+        <a href="https://www.youtube.com/@passionforchrist845">YouTube</a>
+        <a href="https://www.tiktok.com/@passion4christchurch">TikTok</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
